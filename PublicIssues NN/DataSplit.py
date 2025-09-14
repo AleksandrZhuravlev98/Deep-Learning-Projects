@@ -12,3 +12,4 @@ splitfolders.ratio(
     seed=42,
     ratio=(.8, .05, .15),
     group_prefix=None
+)
